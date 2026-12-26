@@ -1,4 +1,3 @@
-# .github
 # 🚀 ArambhHai
 
 ### Building Digital Solutions for a Better Tomorrow.
